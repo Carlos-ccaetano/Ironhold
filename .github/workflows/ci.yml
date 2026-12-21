@@ -49,12 +49,6 @@ jobs:
           key: ${{ runner.os }}-mix-${{ hashFiles('mix.lock') }}
           restore-keys: ${{ runner.os }}-mix-
 
-      - name: Diagnose consolidated lock (temporary; do not merge)
-        run: |
-          mix deps.update phoenix phoenix_live_view postgrex bandit sobelow
-          git diff -- mix.lock
-          exit 1
-
       - name: Install dependencies
         run: mix deps.get --check-locked
 
