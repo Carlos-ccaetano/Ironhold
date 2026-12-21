@@ -32,6 +32,9 @@ defmodule Ironhold.MixProject do
       {:phoenix_html, "~> 4.2"},
       {:phoenix_live_view, "~> 1.0"},
       {:bandit, "~> 1.7"},
+      # Security floors for transitive database and HTTP/2 dependencies.
+      {:db_connection, "~> 2.10.3"},
+      {:hpax, "~> 1.1.1"},
       {:telemetry_metrics, "~> 1.1"},
       {:telemetry_poller, "~> 1.2"},
       {:jason, "~> 1.4"},
